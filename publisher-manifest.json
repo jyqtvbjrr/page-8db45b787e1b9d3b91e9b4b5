@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "cc3ff7eac15c05489916cb8a",
+  "owner": "jyqtvbjrr",
+  "repo": "page-8db45b787e1b9d3b91e9b4b5",
+  "title": "机场榜单",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8db45b787e1b9d3b91e9b4b5",
+      "a": "机场榜单",
+      "b": "",
+      "entity": "机场榜单",
+      "brand": "机场榜单",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7c8e46dd55674106a2f797e76dd549484aa427e2687b2bdec44e491c9b37a19b",
+      "content": {
+        "keyword1": "机场榜单",
+        "keyword2": "",
+        "primary_entity": "机场榜单",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "机场榜单提供专业VPN加速器服务，多种订阅方案满足不同需求。立即下载官方客户端开启高速网络加速之旅，解锁流媒体与游戏优化。",
+          "AI_DESCRIPTION": "机场榜单提供专业VPN加速器服务，多种订阅方案满足不同需求。立即下载官方客户端开启高速网络加速之旅，解锁流媒体与游戏优化。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --coral: #f47c60;\n            --warm-white: #f8f9fa;\n            --dark-text: #2c3e50;\n            --light-text: #555;\n        }\n        * { margin:0; padding:0; box-sizing:border-box; }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background: var(--warm-white);\n            color: var(--dark-text);\n            line-height: 1.7;\n            font-size: 16px;\n            max-width: 640px;\n            margin: 0 auto;\n            padding: 0 16px;\n            background-color: #fff;\n        }\n        @media (max-width: 640px) {\n            body { font-size: 15px; }\n        }\n        main { padding: 20px 0; }\n        h1 {\n            font-size: 28px;\n            font-weight: 700;\n            color: var(--dark-text);\n            text-align: center;\n            margin-bottom: 8px;\n        }\n        h2 {\n            font-size: 22px;\n            color: var(--dark-text);\n            margin: 32px 0 16px;\n            border-bottom: 2px solid var(--coral);\n            padding-bottom: 8px;\n        }\n        .hero {\n            text-align: center;\n            background: linear-gradient(to bottom, #fff, #f8f9fa);\n            padding: 40px 20px;\n            border-radius: 12px;\n            margin-bottom: 32px;\n        }\n        .plans-grid {\n            display: flex;\n            flex-direction: column;\n            gap: 20px;\n            margin-bottom: 32px;\n        }\n        .plan-card {\n            background: #fff;\n            border: 2px solid #eee;\n            border-radius: 12px;\n            padding: 24px;\n            box-shadow: 0 4px 12px rgba(0,0,0,0.04);\n        }\n        .plan-card.featured {\n            border-color: var(--coral);\n            box-shadow: 0 6px 20px rgba(244,124,96,0.15);\n        }\n        .plan-name {\n            font-size: 20px;\n            font-weight: 600;\n            color: var(--dark-text);\n            margin-bottom: 12px;\n        }\n        .price {\n            font-size: 28px;\n            font-weight: 700;\n            color: var(--dark-text);\n            margin-bottom: 8px;\n        }\n        .annual {\n            color: var(--coral);\n            font-size: 15px;\n            margin-bottom: 16px;\n        }\n        .features {\n            display: flex;\n            flex-direction: column;\n            gap: 10px;\n            font-size: 15px;\n            color: var(--light-text);\n        }\n        .step-list {\n            counter-reset: step;\n            list-style: none;\n        }\n        .step-list li {\n            counter-increment: step;\n            position: relative;\n            padding-left: 50px;\n            margin-bottom: 28px;\n        }\n        .step-list li:before {\n            content: counter(step);\n            position: absolute;\n            left: 0;\n            top: 0;\n            width: 32px;\n            height: 32px;\n            background: var(--coral);\n            color: white;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            font-weight: 700;\n            font-size: 18px;\n        }\n        details {\n            background: #fff;\n            border: 1px solid #eee;\n            border-radius: 12px;\n            margin-bottom: 16px;\n            padding: 0 16px;\n        }\n        summary {\n            font-size: 18px;\n            font-weight: 600;\n            color: var(--dark-text);\n            padding: 20px 0;\n            cursor: pointer;\n            list-style: none;\n        }\n        summary::-webkit-details-marker { display: none; }\n        footer {\n            text-align: center;\n            padding: 40px 20px 20px;\n            color: var(--light-text);\n            font-size: 14px;\n        }\n        .structured-data {\n            display: none;\n        }\n    </style>\n\n\n    <main>\n        <div class=\"hero\">\n            <h1>机场榜单</h1>\n            <p>专业VPN加速器 | 机场订阅 | 客户端下载</p>\n        </div>\n\n        <section>\n            <h2>品牌简介</h2>\n            <p>机场榜单是专注于全球网络加速服务的专业平台，提供稳定高速的VPN节点与机场订阅方案。无论日常浏览、流媒体追剧还是游戏加速，我们都为您提供安全可靠的连接体验。官方客户端一键直连，真正做到零延迟、零丢包。</p>\n        </section>\n\n        <section>\n            <h2>使用场景</h2>\n            <ul>\n                <li>追剧解锁Netflix、Disney+、YouTube等国际平台</li>\n                <li>游戏加速优化海外服务器延迟</li>\n                <li>企业远程办公与团队协作</li>\n                <li>日常科学上网与隐私保护</li>\n                <li>海外留学与商务旅行网络稳定</li>\n            </ul>\n        </section>\n\n        <section id=\"plans\">\n            <h2>订阅方案</h2>\n            <div class=\"plans-grid\">\n                <div class=\"plan-card\">\n                    <div class=\"plan-name\">基础版</div>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <div class=\"features\">\n                        <div>每月 100GB 极速流量</div>\n                        <div>支持 3 台设备同时在线</div>\n                        <div>解锁基础流媒体</div>\n                        <div>普通线路节点池</div>\n                    </div>\n                </div>\n                <div class=\"plan-card featured\">\n                    <div class=\"plan-name\">旗舰版</div>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <div class=\"features\">\n                        <div>每月 300GB 极速流量</div>\n                        <div>支持 5 台设备同时在线</div>\n                        <div>全节点原生流媒体解锁</div>\n                        <div>IPLC 专线游戏加速优化</div>\n                        <div>7x24 优先工单支持</div>\n                    </div>\n                </div>\n                <div class=\"plan-card\">\n                    <div class=\"plan-name\">团队版</div>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <div class=\"features\">\n                        <div>每月 1000GB 极速流量</div>\n                        <div>支持 20 台设备同时在线</div>\n                        <div>VIP 专属高带宽节点</div>\n                        <div>支持企业定制路由</div>\n                        <div>专属客户经理服务</div>\n                    </div>\n                </div>\n            </div>\n        </section>\n\n        <section>\n            <h2>配置流程</h2>\n            <ol class=\"step-list\">\n                <li>登录官网选择适合的订阅方案</li>\n                <li>完成支付并领取订阅凭证</li>\n                <li>前往官网下载官方客户端</li>\n                <li>安装后使用订阅凭证登录</li>\n                <li>选择节点一键连接享受加速</li>\n            </ol>\n        </section>\n\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>什么是机场榜单？</summary>\n                <p>机场榜单是一个专注于VPN网络加速与机场订阅的服务品牌，提供稳定高速的代理节点与专业客户端下载服务，帮助用户实现全球网络畅通。</p>\n            </details>\n            <details>\n                <summary>如何选择订阅方案？</summary>\n                <p>基础版适合个人日常使用，旗舰版适合需要流媒体与游戏加速的用户，团队版适合企业或多设备用户。根据流量需求与设备数量选择即可。</p>\n            </details>\n            <details>\n                <summary>客户端如何下载？</summary>\n                <p>请访问官网官方下载页面，下载适用于Windows、macOS、Android、iOS的最新客户端。所有版本均经过安全验证。</p>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <p>基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。客户端支持Windows、macOS、Android、iOS等多平台。</p>\n            </details>\n            <details>\n                <summary>节点加速原理是什么？</summary>\n                <p>机场榜单通过智能路由与IPLC专线优化数据传输路径，实现低延迟、高带宽的稳定连接。普通节点适合日常使用，IPLC节点特别优化游戏与视频场景。</p>\n            </details>\n            <details>\n                <summary>售后服务如何保障？</summary>\n                <p>旗舰版及以上方案均提供7x24小时优先工单支持，专业技术团队24小时在线为您解答使用问题。</p>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 机场榜单官网 | 官方下载地址：https://airportlist.com</p>\n        <p>友情链接与合作伙伴：稳定节点推荐 | 安全加速指南</p>\n    </footer>\n    \n\n",
+          "hash": "32c143781f0256fa3a189536fa944cab3d4779f19f4e89d7532945ec0c507452",
+          "seo": {
+            "title": "机场榜单 - VPN加速器 客户端下载 机场订阅官网",
+            "keywords": "机场榜单,VPN加速器,机场订阅,客户端下载,VPN节点,网络加速,机场榜单官网",
+            "description": "机场榜单提供专业VPN加速器服务，多种订阅方案满足不同需求。立即下载官方客户端开启高速网络加速之旅，解锁流媒体与游戏优化。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vanobtx.cn",
+    "host": "p-02c385b996.vanobtx.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "aed498f3ce2a145cefaeccf093a337bdd3a7eb5660aa1784c6634c4a579a8b46",
+    "sitemap.xml": "f4e7e095ef2e84a2458628577d6c2e22c9e091d6d345a65964ed345387208195",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bb0c5ac3f208287855a22cdbc10aeec3eee0ad7d791e7eecfe60cabba7dfe145",
+    "robots.txt": "bc7e782e8e4e62cd18afcabd16feabea71bf432c44140a21833b032d05bd7a5a",
+    "e887b836055e42050d3a05954eff2b10.txt": "de3ab5b074c27bc592024fb0f3cf88eaee040fbc5b82b77624371a833a2ae978"
+  },
+  "revision": "8dbbab18ff90c26f8d85b3d7c81ceab1e16f244c2601ec4b719995d1818b5d13"
+}
